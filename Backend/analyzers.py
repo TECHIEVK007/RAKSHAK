@@ -1,0 +1,1 @@
+#runs the checks (Play Store, token, UPI, text)
